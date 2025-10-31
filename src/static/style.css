@@ -1,0 +1,323 @@
+* {
+    margin: 0;
+    padding: 0;
+    font-family: 'Poppins', sans-serif;
+}
+
+body{
+    background: #051928;
+    min-height: 1500px;
+}
+
+header{
+    position: sticky;
+    top: 0;
+    width: 100%;
+    z-index: 100;
+}
+.menu{
+    display: flex;
+    align-items: flex-start;
+    gap: 40px;
+    margin: 15px;
+}
+
+.menu a{
+    color: #FFF;
+    font-size: 15px;
+    text-decoration: none;
+    padding: 8px 15px;
+    border-radius: 5px;
+    transition: all 0.3s ease;
+    font-weight: 500;
+    text-transform: uppercase;
+}
+
+.menu a:hover{
+    color: #1a75ff;
+    background-color:rgba(26, 117, 255, 0.1); 
+    box-shadow: 0 0 15px rgba(26, 117, 255 0.5);    
+    ;
+    transform: translateY(-2px);
+}
+section{
+    position: relative;
+    width: 100%;
+    height: 100vh;
+    overflow: hidden;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+section:before{
+    content: '';
+    position: absolute;
+    bottom: 0;
+    width: 100%;
+    height: 100px;
+    background:linear-gradient(to top, #051928, transparent);
+    z-index: 1000;
+}
+section:first-of-type::after {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    
+    background: #051928; 
+    mix-blend-mode: color; 
+    
+    z-index: 1000;
+}
+
+section img{
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    pointer-events: none;
+
+}
+
+#text{
+    position: relative;
+    color: #fff;
+    font-size: 10em;
+    z-index: 1;
+}
+
+#road{
+    z-index: 2;
+}
+
+.box{
+    position: relative;
+    display: flex;
+    transform-style: preserve-3d;
+    perspective: 500px;
+}
+
+.box .item{
+    position: absolute;
+    top: calc(50% - 225px);
+    left: calc(50% - 150px);
+    width: 300px;
+    height: 450px;
+    background: #fff;
+    transition: 0.5s;
+    box-shadow: 0 0 50px rgba(0, 0, 0,0.5);
+    transform-origin: bottom;
+    user-select: none;
+    -webkit-box-reflect: below 1px linear-gradient(transparent, transparent, rgba(0, 0, 0, 0.2));
+}
+
+.box .item:nth-child(1){
+    transform: translate3d(-250px,0,0) scale(0.8) rotateY(25deg);
+    z-index: 1;
+}
+.box .item:nth-child(2){
+    transform: translate3d(-250px,0,0) scale(0.8) rotateY(25deg);
+    z-index: 2;
+}
+.box .item:nth-child(3){
+    transform: translate3d(-150px,0,0) scale(0.9) rotateY(15deg);
+    z-index: 3;
+}
+.box .item:nth-child(4){
+    transform: translate3d(0px,0,0) scale(1) rotateY(0deg);
+    z-index: 4
+    ;
+}
+.box .item:nth-child(5){
+    transform: translate3d(150px,0,0) scale(0.9) rotateY(-15deg);
+    z-index: 3;
+}
+.box .item:nth-child(6){
+    transform: translate3d(250px,0,0) scale(0.8) rotateY(-25deg);
+    z-index: 2;
+}
+.box .item:nth-child(7){
+    transform: translate3d(250px,0,0) scale(0.8) rotateY(-25deg);
+    z-index: -1;
+}
+
+.box .item img{
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+
+}
+
+.buttons{
+    position: absolute;
+    bottom: 75px;
+    display: flex;
+    gap: 20px;
+
+}
+
+.buttons span{
+    position: relative;
+    width: 50px;
+    height: 50px;
+    border: 2px solid #fff;
+    border-radius: 50%;
+    cursor: pointer;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    opacity: 0.5;
+}
+.buttons span:hover{
+    opacity: 1;
+}
+
+.buttons span::before{
+    content: '';
+    position: absolute;
+    width: 10px;
+    height: 10px;
+    border-top: 2px solid #fff;
+    border-left: 2px solid #FFF;
+    rotate: -45deg;
+    left: 20px;
+}
+
+.buttons span:last-child::before{
+    content: '';
+    position: absolute;
+    right: 20px;
+    height: 10px;
+    border-top: 2px solid #fff;
+    border-left: 2px solid #FFF;
+    rotate: 135deg;
+    left: initial;
+}
+
+.carro-3d {
+    display: flex;
+    justify-content: flex-start; 
+    align-items: flex-end;      
+    width: 100%;
+    height: 450px;             
+    margin: 0;
+    padding: 0;
+}
+
+#txt-s2{
+    display: flex;
+    justify-content: flex-end;
+    align-items: flex-end;
+    margin: 0;
+    padding: 0;
+}
+
+#txt-s2 h2{
+    font-size: 40px;
+    color: #FFF;
+}
+
+#img-3{
+    display: flex;
+    justify-content: center;
+}
+
+.mission-dashboard {
+    max-width: 1000px;
+    width: 90%;
+    margin: 0 auto;
+    padding: 40px;
+    background-color: #1a2a47;
+    border-radius: 12px;
+    box-shadow: 0 0 30px rgba(0, 0, 0, 0.5), inset 0 0 5px rgba(255, 255, 255, 0.1);
+    border: 1px solid #3b82f633;
+}
+
+.dashboard-title {
+    color: #3b82f6;
+    text-align: center;
+    font-size: 2.5em;
+    margin-bottom: 40px;
+    text-shadow: 0 0 10px #3b82f680;
+}
+
+.dashboard-controls {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 15px;
+    margin-bottom: 40px;
+}
+
+.control-btn {
+    background: #0d1a2d;
+    color: #8fa4c3;
+    border: 1px solid #3b82f655;
+    padding: 12px 20px;
+    border-radius: 8px;
+    cursor: pointer;
+    font-size: 1em;
+    transition: all 0.3s ease;
+    font-family: 'Courier New', monospace;
+    letter-spacing: 1px;
+}
+
+.control-btn:hover {
+    background: #3b82f622;
+    color: #3b82f6;
+    box-shadow: 0 0 15px #3b82f688;
+}
+
+.control-btn.active {
+    background: #3b82f6;
+    color: #0d1a2d; 
+    border-color: #3b82f6;
+    font-weight: bold;
+    box-shadow: 0 0 20px #3b82f6;
+    transform: translateY(-2px);
+}
+
+.dashboard-display {
+    background: #00000088;
+    border: 2px solid #3b82f6;
+    border-radius: 8px;
+    padding: 25px;
+    min-height: 200px;
+    overflow: auto;
+    box-shadow: inset 0 0 15px #3b82f655;
+}
+
+.display-text {
+    color: #00FF00;
+    font-family: 'Courier New', monospace;
+    white-space: pre-wrap;
+    font-size: 1.1em;
+    line-height: 1.6;
+    animation: text-reveal 0.5s ease-out;
+}
+
+@keyframes text-reveal {
+    from { opacity: 0; transform: translateY(10px); }
+    to { opacity: 1; transform: translateY(0); }
+}
+
+#rodape{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    
+}
+#rodape h3{
+    font-size: 15px;
+    text-align: center;
+    color: #ffffff;
+    
+}

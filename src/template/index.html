@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" type="text/css" href="/src/static/style.css">
+    <script type="module" src="https://unpkg.com/@google/model-viewer/dist/model-viewer.min.js"></script>
+
+    <title>Parallax</title>
+</head>
+<body>
+    
+    <section>
+        <img src="/src/images/bg.jpg" id="bg">
+        <img src="/src/images/moon.png" id="moon">
+        <img src="/src/images/mountain.png" id="mountain">
+        <img src="/src/images/road.png" id="road">
+        
+        <h2 id="text">EXEMPLO</h2>
+    </section>
+    
+    <section id="ex1">
+        <div class="box">
+            <div class="item"><img src="/src/images/img1.jpg" alt="img1"></div>
+            <div class="item"><img src="/src/images/img2.jpg" alt="img2"></div>
+            <div class="item"><img src="/src/images/img3.jpg" alt="img3"></div>
+            <div class="item"><img src="/src/images/img4.jpg" alt="img4"></div>
+            <div class="item"><img src="/src/images/img5.jpg" alt="img5"></div>
+            <div class="item"><img src="/src/images/img6.jpg" alt="img6"></div>
+            <div class="item"><img src="/src/images/img7.jpg" alt="img7"></div>
+        </div>
+        <div class="buttons">
+            <span class="prev"></span>
+            <span class="next"></span>
+        </div>
+    </section>
+
+    <section id="ex2">
+        <div class="carro-3d">
+            <model-viewer
+                src="/modelos/toyotagr_supra_gt300__www.vecarz.com.glb"
+                alt="modelo 3D 1"
+                shadow-intensity="1"
+                camera-controls
+                auto-rotate
+                disable-tap
+                style="width: 700px; height: 650px; margin: 0;"
+                camera-orbit="0deg 85deg auto"
+                field-of-view="25deg">
+            </model-viewer>
+        </div>
+        <div id="txt-s2">
+            <h2>Lorem ipsum dolor, sit amet consectetur adipisicing elit. Ipsa perferendis tempore culpa ratione tempora repellat ducimus soluta aut distinctio, sit voluptatum quis quod at laudantium non a atque laboriosam. Labore.</h2>
+        </div>
+    </section>
+    
+    <section id="ex3">
+        <div class="mission-dashboard">
+            <h2 class="dashboard-title">Nossa Missão e Valores</h2>
+            
+            <div class="dashboard-controls" id="mv-controls">
+                <button class="control-btn active" data-content="mission">01 | MISSÃO</button>
+                <button class="control-btn" data-content="vision">02 | VISÃO</button>
+                <button class="control-btn" data-content="value1">03 | INOVAÇÃO</button>
+                <button class="control-btn" data-content="value2">04 | EXCELÊNCIA</button>
+                <button class="control-btn" data-content="value3">05 | PAIXÃO</button>
+            </div>
+            
+            <div class="dashboard-display">
+                <pre class="display-text" id="display-text"></pre>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <div id="rodape">
+            <h3>Todos os direitos reservados a Milleny</h3>
+        </div>
+    </footer>
+
+    <script src="/src/static/script.js"></script> 
+</body>
+</html>
